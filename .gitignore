@@ -1,0 +1,33 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files
+.env*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# personal documents (kept local)
+aisar-cv.pdf
+
+# local editor / AI tooling config
+.claude/
+.vscode/
+
+# playwright mcp artifacts
+.playwright-mcp/
